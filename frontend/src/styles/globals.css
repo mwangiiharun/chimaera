@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #__next {
+  height: 100%;
+}
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+a { @apply text-brand-accent; }
+.card {
+  @apply rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg p-4;
+}
+.btn {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-xl font-semibold transition;
+}
+.btn-prim {
+  @apply bg-brand-accent text-slate-900 hover:opacity-90;
+}
+.btn-ghost {
+  @apply bg-slate-800 text-slate-100 hover:bg-slate-700;
+}
+.table {
+  @apply w-full text-sm;
+}
+.table th {
+  @apply text-left p-2 bg-slate-800 text-slate-300;
+}
+.table td {
+  @apply p-2 border-t border-slate-800;
+}
+.badge {
+  @apply px-2 py-0.5 rounded-md text-xs font-semibold;
+}
+.badge-ok { @apply bg-emerald-600/20 text-emerald-300 border border-emerald-800; }
+.badge-warn { @apply bg-amber-600/20 text-amber-300 border border-amber-800; }
+.badge-err { @apply bg-rose-600/20 text-rose-300 border border-rose-800; }
