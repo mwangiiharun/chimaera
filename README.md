@@ -535,8 +535,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 
-<div align="center">
 
-**Built with ❤️ for automated trading**
-
-</div>
